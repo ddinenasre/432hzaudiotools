@@ -1,0 +1,6 @@
+{
+  "name": "432Hz Pitch Converter",
+  "description": "Convert standard 440Hz audio files to the healing 432Hz tuning, with options to download in WAV or MP3 formats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
